@@ -1,40 +1,36 @@
 # RekenRace
 
-RekenRace is een interactieve rekengame voor kinderen. De speler lost rekensommen op om een raceauto naar de finish te laten rijden.
+A browser game that helps children in Dutch primary school groups 5 to 8 practise mental arithmetic. Each correct answer moves the race car closer to the finish. The game itself is in Dutch.
 
-## Functies
+![A question in RekenRace](docs/screenshot.webp)
 
-- Keuze uit groep 5, 6, 7 en 8
-- Keuze uit moeilijkheid: makkelijk, normaal en moeilijk
-- Rekensommen met optellen, aftrekken, vermenigvuldigen en mix
-- Score, timer en voortgang
-- Levelsysteem
-- Adaptieve moeilijkheid
-- Geluidseffecten en achtergrondmuziek
-- Visuele racebaan met auto en finish
-- Instructieknop voor uitleg
+## Features
 
-## Gebruikte technieken
+- Four school groups and three difficulty settings
+- Addition, subtraction, multiplication or a mix
+- Three levels with a timer, score and streak
+- Difficulty that adapts to the player's answers
+- Sound effects and background music that can be turned off
 
-- HTML
-- CSS
-- JavaScript
+## Tech stack
 
-## Projectstructuur
+HTML, CSS and JavaScript, without dependencies
+
+## Play
+
+Clone the project and open `index.html` in a browser:
+
+```bash
+git clone https://github.com/Raadwajeeh/rekenrace.git
+```
+
+## Project structure
 
 ```text
-rekenrace-main/
+rekenrace/
 ├── index.html
-├── README.md
-├── css/
-│   └── style.css
-├── js/
-│   └── game.js
-├── assets/
-│   ├── background.png
-│   ├── car.png
-│   ├── finish.png
-│   ├── bg-loop.wav
-│   ├── correct.mp3
-│   └── wrong.mp3
-└── submap/
+├── css/style.css
+├── js/game.js      Questions, timer, levels and sound
+├── assets/         Images and audio
+└── docs/           Screenshot
+```
